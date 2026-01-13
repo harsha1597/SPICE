@@ -1,0 +1,7 @@
+build/
+*.csv
+*.txt
+*.cir
+*.cir.control
+*.cir.ng
+__pycache__/
