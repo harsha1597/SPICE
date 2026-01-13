@@ -56,6 +56,3 @@ To run the validation suite (requires Python 3 and NGSPICE):
 ```bash
 python3 tests/validation_scripts/validate.py
 ```
-
-## License
-MIT License
